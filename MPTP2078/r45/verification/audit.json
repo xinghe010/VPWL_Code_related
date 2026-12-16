@@ -1,0 +1,38 @@
+{
+  "implementation": "R45 reference reconstruction",
+  "pairs": 6903,
+  "ordered_rows_sha256": "6f7292e9794113e4183eb5b417cdd6dd8ac9d52ab27f7944f1d4f6fa4ce435d2",
+  "statements_sha256": "4910af47da73556765dd3cf80b9bef805d9ac34d4c1fdc4c4c9266253468a23e",
+  "fixtures": {
+    "complement": true,
+    "rooted_unification": true,
+    "wrong_endpoint": true,
+    "wrong_polarity": true,
+    "wrong_substitution": true,
+    "truncated_trace": true,
+    "equality_lhs": true,
+    "wrong_equality_side": true,
+    "wrong_occurrence_path": true,
+    "equality_rhs": true,
+    "occurs_check": true
+  },
+  "archived_certificates_verified": 104,
+  "replayed_records": 232419,
+  "strict_by_type": {
+    "unifiable": 208647,
+    "equality_lhs": 10866,
+    "equality_rhs": 9033,
+    "complementary_literal": 3873
+  },
+  "structural_by_type": {
+    "exact_match": 165726,
+    "same_scope": 471858,
+    "same_functor": 12199,
+    "same_predicate": 20410
+  },
+  "indexed_equals_exhaustive": true,
+  "historical_counts_checked": true,
+  "count_differences": 0,
+  "first_differences": [],
+  "reference_sha256": "7a221f5778f00e43fb701986e297c22ee4ba8faa8c5ae2f507e1887a3265fa05"
+}

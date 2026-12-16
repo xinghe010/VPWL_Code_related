@@ -1,0 +1,5 @@
+numpy>=1.23
+lark>=1.1
+torch>=2.0
+torch-geometric>=2.3
+# torch-scatter must match the installed PyTorch and CUDA builds.

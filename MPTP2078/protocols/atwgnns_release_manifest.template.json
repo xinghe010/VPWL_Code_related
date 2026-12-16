@@ -1,0 +1,12 @@
+{
+  "source": "ATWGNN v1.0.0 release",
+  "release_url": "https://github.com/xinghe010/ATWGNN/releases/tag/v1.0.0",
+  "note": "Replace every placeholder with SHA-256 computed from the untouched official release files.",
+  "sha256": {
+    "train": "REPLACE_WITH_OFFICIAL_RELEASE_SHA256",
+    "valid": "REPLACE_WITH_OFFICIAL_RELEASE_SHA256",
+    "test": "REPLACE_WITH_OFFICIAL_RELEASE_SHA256",
+    "statements": "REPLACE_WITH_OFFICIAL_RELEASE_SHA256",
+    "node_dict.pkl": "REPLACE_WITH_OFFICIAL_RELEASE_SHA256"
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "default",
+    "feedback_lr": 0.001,
+    "feedback_weight_decay": 0.0001,
+    "feedback_lr_step": 50,
+    "feedback_lr_gamma": 0.5,
+    "ranking_weight": 0.2,
+    "ranking_margin": 0.2
+  },
+  {
+    "id": "lr_5e4",
+    "feedback_lr": 0.0005,
+    "feedback_weight_decay": 0.0001,
+    "feedback_lr_step": 50,
+    "feedback_lr_gamma": 0.5,
+    "ranking_weight": 0.2,
+    "ranking_margin": 0.2
+  },
+  {
+    "id": "lr_15e3",
+    "feedback_lr": 0.0015,
+    "feedback_weight_decay": 0.0001,
+    "feedback_lr_step": 50,
+    "feedback_lr_gamma": 0.5,
+    "ranking_weight": 0.2,
+    "ranking_margin": 0.2
+  },
+  {
+    "id": "rank_01",
+    "feedback_lr": 0.001,
+    "feedback_weight_decay": 0.0001,
+    "feedback_lr_step": 50,
+    "feedback_lr_gamma": 0.5,
+    "ranking_weight": 0.1,
+    "ranking_margin": 0.2
+  },
+  {
+    "id": "rank_03",
+    "feedback_lr": 0.001,
+    "feedback_weight_decay": 0.0001,
+    "feedback_lr_step": 50,
+    "feedback_lr_gamma": 0.5,
+    "ranking_weight": 0.3,
+    "ranking_margin": 0.2
+  },
+  {
+    "id": "margin_01",
+    "feedback_lr": 0.001,
+    "feedback_weight_decay": 0.0001,
+    "feedback_lr_step": 50,
+    "feedback_lr_gamma": 0.5,
+    "ranking_weight": 0.2,
+    "ranking_margin": 0.1
+  }
+]
