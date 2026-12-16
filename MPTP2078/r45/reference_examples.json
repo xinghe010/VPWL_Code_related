@@ -1,0 +1,5934 @@
+[
+  {
+    "q": "t21_zfmisc_1",
+    "p": "l32_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "l32_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "l32_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 6,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "l32_xboole_1",
+    "record": {
+      "source_node": 10,
+      "target_node": 6,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 6,
+        "target_path": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "l32_xboole_1",
+    "record": {
+      "source_node": 10,
+      "target_node": 7,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 7,
+        "target_path": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "l32_xboole_1",
+    "record": {
+      "source_node": 10,
+      "target_node": 6,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:1",
+        "remaining_term": [
+          "v",
+          "Q:bound:1"
+        ],
+        "target_formula": "C",
+        "target_root": 6,
+        "target_path": [
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "l32_xboole_1",
+    "record": {
+      "source_node": 10,
+      "target_node": 7,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:1",
+        "remaining_term": [
+          "v",
+          "Q:bound:1"
+        ],
+        "target_formula": "C",
+        "target_root": 7,
+        "target_path": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "t39_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "t39_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "t39_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 5,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "f",
+                  "term:k4_xboole_0",
+                  [
+                    [
+                      "v",
+                      "C:bound:3"
+                    ],
+                    [
+                      "v",
+                      "C:bound:1"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "f",
+                  "term:k4_xboole_0",
+                  [
+                    [
+                      "v",
+                      "C:bound:3"
+                    ],
+                    [
+                      "v",
+                      "C:bound:1"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "t39_xboole_1",
+    "record": {
+      "source_node": 10,
+      "target_node": 5,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 5,
+        "target_path": [
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "f",
+                  "term:k4_xboole_0",
+                  [
+                    [
+                      "v",
+                      "C:bound:3"
+                    ],
+                    [
+                      "v",
+                      "C:bound:1"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "f",
+                  "term:k4_xboole_0",
+                  [
+                    [
+                      "v",
+                      "C:bound:3"
+                    ],
+                    [
+                      "v",
+                      "C:bound:1"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "t39_xboole_1",
+    "record": {
+      "source_node": 10,
+      "target_node": 6,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 6,
+        "target_path": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "t39_xboole_1",
+    "record": {
+      "source_node": 10,
+      "target_node": 7,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 7,
+        "target_path": [
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "t39_xboole_1",
+    "record": {
+      "source_node": 10,
+      "target_node": 5,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:1",
+        "remaining_term": [
+          "v",
+          "Q:bound:1"
+        ],
+        "target_formula": "C",
+        "target_root": 5,
+        "target_path": [
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "f",
+                  "term:k4_xboole_0",
+                  [
+                    [
+                      "v",
+                      "C:bound:3"
+                    ],
+                    [
+                      "v",
+                      "C:bound:1"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "f",
+                  "term:k4_xboole_0",
+                  [
+                    [
+                      "v",
+                      "C:bound:3"
+                    ],
+                    [
+                      "v",
+                      "C:bound:1"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "t39_xboole_1",
+    "record": {
+      "source_node": 10,
+      "target_node": 6,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:1",
+        "remaining_term": [
+          "v",
+          "Q:bound:1"
+        ],
+        "target_formula": "C",
+        "target_root": 6,
+        "target_path": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t21_zfmisc_1",
+    "p": "t39_xboole_1",
+    "record": {
+      "source_node": 10,
+      "target_node": 7,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:1",
+        "remaining_term": [
+          "v",
+          "Q:bound:1"
+        ],
+        "target_formula": "C",
+        "target_root": 7,
+        "target_path": [
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "dt_k7_relat_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "dt_k7_relat_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 2,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:2"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:2"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "dt_k7_relat_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 6,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k7_relat_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k7_relat_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "dt_k7_relat_1",
+    "record": {
+      "source_node": 5,
+      "target_node": 5,
+      "relation": "complementary_literal",
+      "metadata": {
+        "polarity_Q": -1,
+        "polarity_C": 1
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k7_relat_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "atom:v1_relat_1",
+            1
+          ],
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k7_relat_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "dt_k7_relat_1",
+    "record": {
+      "source_node": 9,
+      "target_node": 6,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 9,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_xboole_0",
+        "remaining_term": [
+          "f",
+          "term:k1_xboole_0",
+          []
+        ],
+        "target_formula": "C",
+        "target_root": 6,
+        "target_path": [
+          2,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k7_relat_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k7_relat_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "t12_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "t12_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "t12_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 7,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "t12_xboole_1",
+    "record": {
+      "source_node": 9,
+      "target_node": 7,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 9,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_xboole_0",
+        "remaining_term": [
+          "f",
+          "term:k1_xboole_0",
+          []
+        ],
+        "target_formula": "C",
+        "target_root": 7,
+        "target_path": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "t12_xboole_1",
+    "record": {
+      "source_node": 10,
+      "target_node": 6,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 6,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "k2_xboole_0(C:bound:1,C:bound:3)",
+        "remaining_term": [
+          "f",
+          "term:k2_xboole_0",
+          [
+            [
+              "v",
+              "C:bound:1"
+            ],
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "target_formula": "Q",
+        "target_root": 10,
+        "target_path": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "C:bound:3",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "C:bound:3",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "t12_xboole_1",
+    "record": {
+      "source_node": 13,
+      "target_node": 6,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 6,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "k2_xboole_0(C:bound:1,C:bound:3)",
+        "remaining_term": [
+          "f",
+          "term:k2_xboole_0",
+          [
+            [
+              "v",
+              "C:bound:1"
+            ],
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "target_formula": "Q",
+        "target_root": 13,
+        "target_path": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "C:bound:3",
+            [
+              "f",
+              "term:k1_relat_1",
+              [
+                [
+                  "v",
+                  "Q:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "C:bound:3",
+            [
+              "f",
+              "term:k1_relat_1",
+              [
+                [
+                  "v",
+                  "Q:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t152_relat_1",
+    "p": "t12_xboole_1",
+    "record": {
+      "source_node": 15,
+      "target_node": 6,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 6,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "k2_xboole_0(C:bound:1,C:bound:3)",
+        "remaining_term": [
+          "f",
+          "term:k2_xboole_0",
+          [
+            [
+              "v",
+              "C:bound:1"
+            ],
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "target_formula": "Q",
+        "target_root": 15,
+        "target_path": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "C:bound:3",
+            [
+              "f",
+              "term:k9_relat_1",
+              [
+                [
+                  "v",
+                  "Q:bound:3"
+                ],
+                [
+                  "v",
+                  "Q:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "C:bound:3",
+            [
+              "f",
+              "term:k9_relat_1",
+              [
+                [
+                  "v",
+                  "Q:bound:3"
+                ],
+                [
+                  "v",
+                  "Q:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t100_xboole_1",
+    "p": "t92_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t100_xboole_1",
+    "p": "t92_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k5_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k5_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t100_xboole_1",
+    "p": "t92_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 4,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t100_xboole_1",
+    "p": "t54_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t100_xboole_1",
+    "p": "t54_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t100_xboole_1",
+    "p": "t54_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 5,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:5"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:5"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t100_xboole_1",
+    "p": "t54_xboole_1",
+    "record": {
+      "source_node": 4,
+      "target_node": 7,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 4,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k5_xboole_0(Q:bound:1,k3_xboole_0(Q:bound:1,Q:bound:3))",
+        "remaining_term": [
+          "f",
+          "term:k5_xboole_0",
+          [
+            [
+              "v",
+              "Q:bound:1"
+            ],
+            [
+              "f",
+              "term:k3_xboole_0",
+              [
+                [
+                  "v",
+                  "Q:bound:1"
+                ],
+                [
+                  "v",
+                  "Q:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "target_formula": "C",
+        "target_root": 7,
+        "target_path": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ],
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k3_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "term:k4_xboole_0",
+            2
+          ],
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ],
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k3_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t100_xboole_1",
+    "p": "t54_xboole_1",
+    "record": {
+      "source_node": 4,
+      "target_node": 10,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 4,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k5_xboole_0(Q:bound:1,k3_xboole_0(Q:bound:1,Q:bound:3))",
+        "remaining_term": [
+          "f",
+          "term:k5_xboole_0",
+          [
+            [
+              "v",
+              "Q:bound:1"
+            ],
+            [
+              "f",
+              "term:k3_xboole_0",
+              [
+                [
+                  "v",
+                  "Q:bound:1"
+                ],
+                [
+                  "v",
+                  "Q:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "target_formula": "C",
+        "target_root": 10,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ],
+          [
+            "Q:bound:3",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "term:k4_xboole_0",
+            2
+          ],
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ],
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t100_xboole_1",
+    "p": "t54_xboole_1",
+    "record": {
+      "source_node": 4,
+      "target_node": 11,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 4,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k5_xboole_0(Q:bound:1,k3_xboole_0(Q:bound:1,Q:bound:3))",
+        "remaining_term": [
+          "f",
+          "term:k5_xboole_0",
+          [
+            [
+              "v",
+              "Q:bound:1"
+            ],
+            [
+              "f",
+              "term:k3_xboole_0",
+              [
+                [
+                  "v",
+                  "Q:bound:1"
+                ],
+                [
+                  "v",
+                  "Q:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "target_formula": "C",
+        "target_root": 11,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ],
+          [
+            "Q:bound:3",
+            [
+              "v",
+              "C:bound:5"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "term:k4_xboole_0",
+            2
+          ],
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ],
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "v",
+              "C:bound:5"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "l3_zfmisc_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "l3_zfmisc_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "l3_zfmisc_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 6,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k1_tarski",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k1_tarski",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "l3_zfmisc_1",
+    "record": {
+      "source_node": 14,
+      "target_node": 6,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 14,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_tarski(Q:bound:1)",
+        "remaining_term": [
+          "f",
+          "term:k1_tarski",
+          [
+            [
+              "v",
+              "Q:bound:1"
+            ]
+          ]
+        ],
+        "target_formula": "C",
+        "target_root": 6,
+        "target_path": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_tarski",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_tarski",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "l3_zfmisc_1",
+    "record": {
+      "source_node": 14,
+      "target_node": 9,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 14,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_tarski(Q:bound:1)",
+        "remaining_term": [
+          "f",
+          "term:k1_tarski",
+          [
+            [
+              "v",
+              "Q:bound:1"
+            ]
+          ]
+        ],
+        "target_formula": "C",
+        "target_root": 9,
+        "target_path": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "l3_zfmisc_1",
+    "record": {
+      "source_node": 14,
+      "target_node": 6,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 14,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_tarski(Q:bound:1)",
+        "remaining_term": [
+          "f",
+          "term:k1_tarski",
+          [
+            [
+              "v",
+              "Q:bound:1"
+            ]
+          ]
+        ],
+        "target_formula": "C",
+        "target_root": 6,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_tarski",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_tarski",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "l3_zfmisc_1",
+    "record": {
+      "source_node": 14,
+      "target_node": 6,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 14,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 6,
+        "target_path": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "term:k1_tarski",
+            1
+          ],
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "l3_zfmisc_1",
+    "record": {
+      "source_node": 14,
+      "target_node": 6,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 14,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 6,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "term:k1_tarski",
+            1
+          ],
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "l3_zfmisc_1",
+    "record": {
+      "source_node": 15,
+      "target_node": 6,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 15,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:5",
+        "remaining_term": [
+          "v",
+          "Q:bound:5"
+        ],
+        "target_formula": "C",
+        "target_root": 6,
+        "target_path": [
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "term:k1_tarski",
+            1
+          ],
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "t46_enumset1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "t46_enumset1",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "t46_enumset1",
+    "record": {
+      "source_node": 1,
+      "target_node": 5,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:5"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:5"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "t46_enumset1",
+    "record": {
+      "source_node": 14,
+      "target_node": 9,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 14,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_tarski(Q:bound:1)",
+        "remaining_term": [
+          "f",
+          "term:k1_tarski",
+          [
+            [
+              "v",
+              "Q:bound:1"
+            ]
+          ]
+        ],
+        "target_formula": "C",
+        "target_root": 9,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ],
+                [
+                  "v",
+                  "C:bound:7"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ],
+                [
+                  "v",
+                  "C:bound:7"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "t46_enumset1",
+    "record": {
+      "source_node": 14,
+      "target_node": 10,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 14,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_tarski(Q:bound:1)",
+        "remaining_term": [
+          "f",
+          "term:k1_tarski",
+          [
+            [
+              "v",
+              "Q:bound:1"
+            ]
+          ]
+        ],
+        "target_formula": "C",
+        "target_root": 10,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "f",
+                  "term:k1_enumset1",
+                  [
+                    [
+                      "v",
+                      "C:bound:1"
+                    ],
+                    [
+                      "v",
+                      "C:bound:3"
+                    ],
+                    [
+                      "v",
+                      "C:bound:5"
+                    ]
+                  ]
+                ],
+                [
+                  "f",
+                  "term:k1_tarski",
+                  [
+                    [
+                      "v",
+                      "C:bound:7"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "f",
+                  "term:k1_enumset1",
+                  [
+                    [
+                      "v",
+                      "C:bound:1"
+                    ],
+                    [
+                      "v",
+                      "C:bound:3"
+                    ],
+                    [
+                      "v",
+                      "C:bound:5"
+                    ]
+                  ]
+                ],
+                [
+                  "f",
+                  "term:k1_tarski",
+                  [
+                    [
+                      "v",
+                      "C:bound:7"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "t46_enumset1",
+    "record": {
+      "source_node": 14,
+      "target_node": 11,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 14,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_tarski(Q:bound:1)",
+        "remaining_term": [
+          "f",
+          "term:k1_tarski",
+          [
+            [
+              "v",
+              "Q:bound:1"
+            ]
+          ]
+        ],
+        "target_formula": "C",
+        "target_root": 11,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "t46_enumset1",
+    "record": {
+      "source_node": 14,
+      "target_node": 12,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 14,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 12,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:7"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "term:k1_tarski",
+            1
+          ],
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:7"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "t46_enumset1",
+    "record": {
+      "source_node": 15,
+      "target_node": 12,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 15,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:5",
+        "remaining_term": [
+          "v",
+          "Q:bound:5"
+        ],
+        "target_formula": "C",
+        "target_root": 12,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:7"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "term:k1_tarski",
+            1
+          ],
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:7"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t43_zfmisc_1",
+    "p": "t46_enumset1",
+    "record": {
+      "source_node": 10,
+      "target_node": 8,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 8,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "k2_enumset1(C:bound:1,C:bound:3,C:bound:5,C:bound:7)",
+        "remaining_term": [
+          "f",
+          "term:k2_enumset1",
+          [
+            [
+              "v",
+              "C:bound:1"
+            ],
+            [
+              "v",
+              "C:bound:3"
+            ],
+            [
+              "v",
+              "C:bound:5"
+            ],
+            [
+              "v",
+              "C:bound:7"
+            ]
+          ]
+        ],
+        "target_formula": "Q",
+        "target_root": 10,
+        "target_path": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ],
+          [
+            "Q:bound:5",
+            [
+              "f",
+              "term:k1_tarski",
+              [
+                [
+                  "v",
+                  "C:bound:7"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "term:k2_xboole_0",
+            2
+          ],
+          [
+            "orient"
+          ],
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ],
+          [
+            "orient"
+          ],
+          [
+            "bind",
+            "Q:bound:5",
+            [
+              "f",
+              "term:k1_tarski",
+              [
+                [
+                  "v",
+                  "C:bound:7"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t50_relset_1",
+    "p": "rc1_xboole_0",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t50_relset_1",
+    "p": "rc1_xboole_0",
+    "record": {
+      "source_node": 6,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:6",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:6",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t50_relset_1",
+    "p": "rc1_xboole_0",
+    "record": {
+      "source_node": 11,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:11",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:11",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t50_relset_1",
+    "p": "redefinition_k8_relset_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t50_relset_1",
+    "p": "redefinition_k8_relset_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 2,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:2"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:2"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t50_relset_1",
+    "p": "redefinition_k8_relset_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t50_relset_1",
+    "p": "redefinition_k8_relset_1",
+    "record": {
+      "source_node": 25,
+      "target_node": 6,
+      "relation": "complementary_literal",
+      "metadata": {
+        "polarity_Q": 1,
+        "polarity_C": -1
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:23",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ],
+          [
+            "Q:bound:6",
+            [
+              "f",
+              "term:k1_zfmisc_1",
+              [
+                [
+                  "f",
+                  "term:k2_zfmisc_1",
+                  [
+                    [
+                      "v",
+                      "C:bound:1"
+                    ],
+                    [
+                      "v",
+                      "C:bound:2"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "atom:m1_subset_1",
+            2
+          ],
+          [
+            "bind",
+            "Q:bound:23",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ],
+          [
+            "bind",
+            "Q:bound:6",
+            [
+              "f",
+              "term:k1_zfmisc_1",
+              [
+                [
+                  "f",
+                  "term:k2_zfmisc_1",
+                  [
+                    [
+                      "v",
+                      "C:bound:1"
+                    ],
+                    [
+                      "v",
+                      "C:bound:2"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "idempotence_k2_xboole_0",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "idempotence_k2_xboole_0",
+    "record": {
+      "source_node": 1,
+      "target_node": 4,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "idempotence_k2_xboole_0",
+    "record": {
+      "source_node": 3,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "idempotence_k2_xboole_0",
+    "record": {
+      "source_node": 10,
+      "target_node": 4,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 4,
+        "target_path": [
+          2,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "idempotence_k2_xboole_0",
+    "record": {
+      "source_node": 10,
+      "target_node": 4,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:1",
+        "remaining_term": [
+          "v",
+          "Q:bound:1"
+        ],
+        "target_formula": "C",
+        "target_root": 4,
+        "target_path": [
+          2,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "idempotence_k2_xboole_0",
+    "record": {
+      "source_node": 8,
+      "target_node": 3,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 3,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "k2_xboole_0(C:bound:1,C:bound:1)",
+        "remaining_term": [
+          "f",
+          "term:k2_xboole_0",
+          [
+            [
+              "v",
+              "C:bound:1"
+            ],
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "target_formula": "Q",
+        "target_root": 8,
+        "target_path": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "C:bound:1",
+            [
+              "f",
+              "term:k1_tarski",
+              [
+                [
+                  "v",
+                  "Q:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "C:bound:1",
+            [
+              "f",
+              "term:k1_tarski",
+              [
+                [
+                  "v",
+                  "Q:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "idempotence_k2_xboole_0",
+    "record": {
+      "source_node": 9,
+      "target_node": 3,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 3,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "k2_xboole_0(C:bound:1,C:bound:1)",
+        "remaining_term": [
+          "f",
+          "term:k2_xboole_0",
+          [
+            [
+              "v",
+              "C:bound:1"
+            ],
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "target_formula": "Q",
+        "target_root": 9,
+        "target_path": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "C:bound:1",
+            [
+              "f",
+              "term:k2_tarski",
+              [
+                [
+                  "v",
+                  "Q:bound:3"
+                ],
+                [
+                  "v",
+                  "Q:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "C:bound:1",
+            [
+              "f",
+              "term:k2_tarski",
+              [
+                [
+                  "v",
+                  "Q:bound:3"
+                ],
+                [
+                  "v",
+                  "Q:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "t112_enumset1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "t112_enumset1",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "t112_enumset1",
+    "record": {
+      "source_node": 1,
+      "target_node": 5,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:5"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:5"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "t112_enumset1",
+    "record": {
+      "source_node": 10,
+      "target_node": 9,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 9,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ],
+                [
+                  "v",
+                  "C:bound:7"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ],
+                [
+                  "v",
+                  "C:bound:7"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "t112_enumset1",
+    "record": {
+      "source_node": 10,
+      "target_node": 10,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 10,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:7"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k2_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:7"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "t112_enumset1",
+    "record": {
+      "source_node": 10,
+      "target_node": 9,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:1",
+        "remaining_term": [
+          "v",
+          "Q:bound:1"
+        ],
+        "target_formula": "C",
+        "target_root": 9,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ],
+                [
+                  "v",
+                  "C:bound:7"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ],
+                [
+                  "v",
+                  "C:bound:7"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t8_zfmisc_1",
+    "p": "t112_enumset1",
+    "record": {
+      "source_node": 10,
+      "target_node": 10,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 10,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:1",
+        "remaining_term": [
+          "v",
+          "Q:bound:1"
+        ],
+        "target_formula": "C",
+        "target_root": 10,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:7"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_enumset1",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:7"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "symmetry_r1_xboole_0",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "symmetry_r1_xboole_0",
+    "record": {
+      "source_node": 1,
+      "target_node": 2,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:2"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:2"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "symmetry_r1_xboole_0",
+    "record": {
+      "source_node": 3,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "C:bound:1",
+            [
+              "f",
+              "term:k9_relat_1",
+              [
+                [
+                  "f",
+                  "term:k1_xboole_0",
+                  []
+                ],
+                [
+                  "v",
+                  "Q:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "orient"
+          ],
+          [
+            "bind",
+            "C:bound:1",
+            [
+              "f",
+              "term:k9_relat_1",
+              [
+                [
+                  "f",
+                  "term:k1_xboole_0",
+                  []
+                ],
+                [
+                  "v",
+                  "Q:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "t38_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "t38_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "t38_xboole_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 6,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "f",
+              "term:k4_xboole_0",
+              [
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "t38_xboole_1",
+    "record": {
+      "source_node": 3,
+      "target_node": 7,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 7,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_xboole_0",
+        "remaining_term": [
+          "f",
+          "term:k1_xboole_0",
+          []
+        ],
+        "target_formula": "Q",
+        "target_root": 3,
+        "target_path": [
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "C:bound:1",
+            [
+              "f",
+              "term:k9_relat_1",
+              [
+                [
+                  "f",
+                  "term:k1_xboole_0",
+                  []
+                ],
+                [
+                  "v",
+                  "Q:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "C:bound:1",
+            [
+              "f",
+              "term:k9_relat_1",
+              [
+                [
+                  "f",
+                  "term:k1_xboole_0",
+                  []
+                ],
+                [
+                  "v",
+                  "Q:bound:1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "t38_xboole_1",
+    "record": {
+      "source_node": 4,
+      "target_node": 7,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 7,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_xboole_0",
+        "remaining_term": [
+          "f",
+          "term:k1_xboole_0",
+          []
+        ],
+        "target_formula": "Q",
+        "target_root": 4,
+        "target_path": [
+          1,
+          0,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "C:bound:1",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "C:bound:1",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "t38_xboole_1",
+    "record": {
+      "source_node": 4,
+      "target_node": 7,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 7,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_xboole_0",
+        "remaining_term": [
+          "f",
+          "term:k1_xboole_0",
+          []
+        ],
+        "target_formula": "Q",
+        "target_root": 4,
+        "target_path": [
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "C:bound:1",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "C:bound:1",
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "t38_xboole_1",
+    "record": {
+      "source_node": 2,
+      "target_node": 8,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 2,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "k9_relat_1(k1_xboole_0,Q:bound:1)",
+        "remaining_term": [
+          "f",
+          "term:k9_relat_1",
+          [
+            [
+              "f",
+              "term:k1_xboole_0",
+              []
+            ],
+            [
+              "v",
+              "Q:bound:1"
+            ]
+          ]
+        ],
+        "target_formula": "C",
+        "target_root": 8,
+        "target_path": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [],
+        "trace": [
+          [
+            "delete"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "t38_xboole_1",
+    "record": {
+      "source_node": 4,
+      "target_node": 7,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 7,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "C:bound:1",
+        "remaining_term": [
+          "v",
+          "C:bound:1"
+        ],
+        "target_formula": "Q",
+        "target_root": 4,
+        "target_path": [
+          1,
+          0,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [],
+        "trace": [
+          [
+            "delete"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t150_relat_1",
+    "p": "t38_xboole_1",
+    "record": {
+      "source_node": 4,
+      "target_node": 7,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 7,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "C:bound:1",
+        "remaining_term": [
+          "v",
+          "C:bound:1"
+        ],
+        "target_formula": "Q",
+        "target_root": 4,
+        "target_path": [
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [],
+        "trace": [
+          [
+            "delete"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "dt_k8_relset_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "dt_k8_relset_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 2,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:2"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:2"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "dt_k8_relset_1",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "dt_k8_relset_1",
+    "record": {
+      "source_node": 12,
+      "target_node": 9,
+      "relation": "complementary_literal",
+      "metadata": {
+        "polarity_Q": -1,
+        "polarity_C": 1
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "C:bound:1",
+            [
+              "f",
+              "term:k2_zfmisc_1",
+              [
+                [
+                  "f",
+                  "term:k1_tarski",
+                  [
+                    [
+                      "v",
+                      "Q:bound:1"
+                    ]
+                  ]
+                ],
+                [
+                  "v",
+                  "Q:bound:3"
+                ]
+              ]
+            ]
+          ],
+          [
+            "Q:bound:5",
+            [
+              "f",
+              "term:k8_relset_1",
+              [
+                [
+                  "f",
+                  "term:k2_zfmisc_1",
+                  [
+                    [
+                      "f",
+                      "term:k1_tarski",
+                      [
+                        [
+                          "v",
+                          "Q:bound:1"
+                        ]
+                      ]
+                    ],
+                    [
+                      "v",
+                      "Q:bound:3"
+                    ]
+                  ]
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:4"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "atom:m1_subset_1",
+            2
+          ],
+          [
+            "bind",
+            "Q:bound:5",
+            [
+              "f",
+              "term:k8_relset_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:4"
+                ]
+              ]
+            ]
+          ],
+          [
+            "decompose",
+            "term:k1_zfmisc_1",
+            1
+          ],
+          [
+            "orient"
+          ],
+          [
+            "bind",
+            "C:bound:1",
+            [
+              "f",
+              "term:k2_zfmisc_1",
+              [
+                [
+                  "f",
+                  "term:k1_tarski",
+                  [
+                    [
+                      "v",
+                      "Q:bound:1"
+                    ]
+                  ]
+                ],
+                [
+                  "v",
+                  "Q:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "dt_k8_relset_1",
+    "record": {
+      "source_node": 17,
+      "target_node": 7,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 17,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_xboole_0",
+        "remaining_term": [
+          "f",
+          "term:k1_xboole_0",
+          []
+        ],
+        "target_formula": "C",
+        "target_root": 7,
+        "target_path": [
+          4,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_zfmisc_1",
+              [
+                [
+                  "f",
+                  "term:k2_zfmisc_1",
+                  [
+                    [
+                      "v",
+                      "C:bound:1"
+                    ],
+                    [
+                      "v",
+                      "C:bound:2"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_zfmisc_1",
+              [
+                [
+                  "f",
+                  "term:k2_zfmisc_1",
+                  [
+                    [
+                      "v",
+                      "C:bound:1"
+                    ],
+                    [
+                      "v",
+                      "C:bound:2"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "dt_k8_relset_1",
+    "record": {
+      "source_node": 17,
+      "target_node": 8,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 17,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_xboole_0",
+        "remaining_term": [
+          "f",
+          "term:k1_xboole_0",
+          []
+        ],
+        "target_formula": "C",
+        "target_root": 8,
+        "target_path": [
+          4,
+          0,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_zfmisc_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_zfmisc_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "dt_k8_relset_1",
+    "record": {
+      "source_node": 17,
+      "target_node": 10,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 17,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_xboole_0",
+        "remaining_term": [
+          "f",
+          "term:k1_xboole_0",
+          []
+        ],
+        "target_formula": "C",
+        "target_root": 10,
+        "target_path": [
+          4,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k8_relset_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:4"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k8_relset_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:2"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:4"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "t41_funct_2",
+    "record": {
+      "source_node": 1,
+      "target_node": 1,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "t41_funct_2",
+    "record": {
+      "source_node": 1,
+      "target_node": 3,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:3"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "t41_funct_2",
+    "record": {
+      "source_node": 1,
+      "target_node": 5,
+      "relation": "unifiable",
+      "metadata": {
+        "domain": "term"
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:5"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:1",
+            [
+              "v",
+              "C:bound:5"
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "t41_funct_2",
+    "record": {
+      "source_node": 17,
+      "target_node": 16,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 17,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_xboole_0",
+        "remaining_term": [
+          "f",
+          "term:k1_xboole_0",
+          []
+        ],
+        "target_formula": "C",
+        "target_root": 16,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_zfmisc_1",
+              [
+                [
+                  "f",
+                  "term:k2_zfmisc_1",
+                  [
+                    [
+                      "v",
+                      "C:bound:1"
+                    ],
+                    [
+                      "v",
+                      "C:bound:3"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_zfmisc_1",
+              [
+                [
+                  "f",
+                  "term:k2_zfmisc_1",
+                  [
+                    [
+                      "v",
+                      "C:bound:1"
+                    ],
+                    [
+                      "v",
+                      "C:bound:3"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "t41_funct_2",
+    "record": {
+      "source_node": 17,
+      "target_node": 17,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 17,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_xboole_0",
+        "remaining_term": [
+          "f",
+          "term:k1_xboole_0",
+          []
+        ],
+        "target_formula": "C",
+        "target_root": 17,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_zfmisc_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k2_zfmisc_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "t41_funct_2",
+    "record": {
+      "source_node": 17,
+      "target_node": 22,
+      "relation": "equality_lhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 17,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "lhs",
+        "remaining_side": "k1_xboole_0",
+        "remaining_term": [
+          "f",
+          "term:k1_xboole_0",
+          []
+        ],
+        "target_formula": "C",
+        "target_root": 22,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_funct_1",
+              [
+                [
+                  "v",
+                  "C:bound:9"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "bind",
+            "Q:bound:3",
+            [
+              "f",
+              "term:k1_funct_1",
+              [
+                [
+                  "v",
+                  "C:bound:9"
+                ],
+                [
+                  "v",
+                  "C:bound:5"
+                ]
+              ]
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "t41_funct_2",
+    "record": {
+      "source_node": 17,
+      "target_node": 25,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "Q",
+        "equality_root": 17,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "Q:bound:3",
+        "remaining_term": [
+          "v",
+          "Q:bound:3"
+        ],
+        "target_formula": "C",
+        "target_root": 25,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [],
+        "trace": [
+          [
+            "delete"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "t41_funct_2",
+    "record": {
+      "source_node": 18,
+      "target_node": 24,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 24,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "C:bound:3",
+        "remaining_term": [
+          "v",
+          "C:bound:3"
+        ],
+        "target_formula": "Q",
+        "target_root": 18,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "certificate": {
+        "substitution": [],
+        "trace": [
+          [
+            "delete"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "q": "t62_funct_2",
+    "p": "t41_funct_2",
+    "record": {
+      "source_node": 22,
+      "target_node": 26,
+      "relation": "equality_rhs",
+      "metadata": {
+        "equality_formula": "C",
+        "equality_root": 26,
+        "equality_symbol": "=",
+        "equality_polarity": 1,
+        "selected_side": "rhs",
+        "remaining_side": "k1_funct_1(k6_relset_1(C:bound:1,C:bound:3,C:bound:7,C:bound:9),C:bound:5)",
+        "remaining_term": [
+          "f",
+          "term:k1_funct_1",
+          [
+            [
+              "f",
+              "term:k6_relset_1",
+              [
+                [
+                  "v",
+                  "C:bound:1"
+                ],
+                [
+                  "v",
+                  "C:bound:3"
+                ],
+                [
+                  "v",
+                  "C:bound:7"
+                ],
+                [
+                  "v",
+                  "C:bound:9"
+                ]
+              ]
+            ],
+            [
+              "v",
+              "C:bound:5"
+            ]
+          ]
+        ],
+        "target_formula": "Q",
+        "target_root": 22,
+        "target_path": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      "certificate": {
+        "substitution": [
+          [
+            "C:bound:5",
+            [
+              "v",
+              "Q:bound:1"
+            ]
+          ],
+          [
+            "C:bound:9",
+            [
+              "v",
+              "Q:bound:5"
+            ]
+          ]
+        ],
+        "trace": [
+          [
+            "decompose",
+            "term:k1_funct_1",
+            2
+          ],
+          [
+            "bind",
+            "C:bound:9",
+            [
+              "v",
+              "Q:bound:5"
+            ]
+          ],
+          [
+            "bind",
+            "C:bound:5",
+            [
+              "v",
+              "Q:bound:1"
+            ]
+          ]
+        ]
+      }
+    }
+  }
+]
